@@ -1,2 +1,2 @@
-# Waste_Idenfification
+# Waste_Identification
 Identifying Waste using Computer Vision
